@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+.DS_Store
+data/fashion_mnist/
+data/fashion_cache/
+data/vector_index/
+reports/*.png
+!data/sample_images/*.png
+
